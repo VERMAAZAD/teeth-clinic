@@ -17,7 +17,7 @@ function show(i){
  const t=T[i];
  [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
  pan.style.animation='none';pan.offsetHeight;pan.style.animation='';
- pan.innerHTML=`<div><h3 style="font-size:1.6rem">${t[0]}</h3><p>${t[1]}</p><h4>Who it helps</h4><p>${t[2]}</p><h4>What happens</h4><p>${t[3]}</p><h4>Aftercare</h4><p>${t[4]}</p><p style="margin-top:20px"><a class="btn" href="#book" data-t="${i}">Book this treatment</a></p></div><div class="timg"><img src="./assets/images/${TI[i]}.jpg" alt="${E(t[0])} at Dr Shashi’s Dental Clinic, Hisar" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'"></div>`;
+ pan.innerHTML=`<div><h3 style="font-size:1.6rem">${t[0]}</h3><p>${t[1]}</p><h4>Who it helps</h4><p>${t[2]}</p><h4>What happens</h4><p>${t[3]}</p><h4>Aftercare</h4><p>${t[4]}</p><p style="margin-top:20px"><a class="btn" href="#book" data-t="${i}">Book this treatment</a></p></div><div class="timg"><img src="./assets/images/${TI[i]}.jpg" alt="${E(t[0])} at Dr Azad’s Dental Clinic, Hisar" width="800" height="600" loading="lazy" onerror="this.style.visibility='hidden'"></div>`;
  pan.querySelector('[data-t]').onclick=()=>{sel.selectedIndex=i+1};
 }
 T.forEach((t,i)=>{const b=document.createElement('button');b.role='tab';b.innerHTML=t[0];b.onclick=()=>show(i);tabs.appendChild(b)});
